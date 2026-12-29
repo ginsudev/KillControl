@@ -1,0 +1,43 @@
+/*
+  Localizable.strings
+  KillControlPrefs
+*/
+
+"BEHAVIOUR" = "Behaviour";
+"SWITCHER" = "App switcher";
+"SWIPE_DOWN" = "Swipe down to kill all";
+"SWIPE_DOWN_DESC" = "Swipe down on any app in the app switcher.";
+"ASK" = "Ask before killing";
+"ASK_DESC" = "Show an alert before killing all apps.";
+"DEVICE_LOCK" = "Device lock";
+"KILL_AFTER_LOCK" = "Kill after lock";
+"KILL_AFTER_LOCK_DESC" = "Kill apps when the device locks.";
+"LOCK_BUTTON" = "Lock button only";
+"LOCK_BUTTON_DESC" = "Don't kill apps when the device locks by itself.";
+"ONLY_CHOSEN" = "Only kill chosen apps";
+"ONLY_CHOSEN_DESC" = "Leave all other apps open.";
+"GRACE_PERIOD" = "Grace period";
+"GRACE_PERIOD_DESC" = "Wait before killing apps. Unlocking cancels it.";
+"SECONDS" = "Seconds";
+"MINUTES" = "Minutes";
+"HOURS" = "Hours";
+"KILL_AFTER" = "Kill after";
+"DEVICE_LOCK_FOOTER" = "Apps you choose here are killed even if they're in the whitelist.";
+"RULES" = "Rules";
+"KILL_RULE" = "Kill on app launch";
+"KILL_RULE_DESC" = "Kill chosen apps when another app opens.";
+"OPEN_RULE" = "Open on app launch";
+"OPEN_RULE_DESC" = "Open chosen apps in the background when another app opens.";
+"WHEN_THIS_OPENS" = "When this app opens";
+"KILL_THESE_APPS" = "Kill these apps";
+"OPEN_THESE_APPS" = "Open these apps";
+"WHITELIST" = "Whitelist";
+"NOW_PLAYING" = "Exclude now playing app";
+"NOW_PLAYING_DESC" = "Don't kill an app while it's playing.";
+"PREVENT_SWIPE" = "Prevent swipe up";
+"PREVENT_SWIPE_DESC" = "Stop protected apps from being swiped away.";
+"GESTURE" = "Whitelist gesture";
+"GESTURE_DESC" = "Hold an app in the app switcher to add or remove it.";
+"ONE_FINGER" = "One finger";
+"TWO_FINGERS" = "Two fingers";
+"WHITELIST_FOOTER" = "Whitelisted apps aren't killed. They have a lock next to their name in the app switcher.";

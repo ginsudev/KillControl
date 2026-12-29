@@ -1,9 +1,9 @@
 Package: com.ginsu.killcontrol
 Name: KillControl
-Version: 0.0.1
+Version: 2.0.0
 Architecture: iphoneos-arm
-Description: An awesome Orion tweak!
+Description: One swipe to kill all apps, and more.
 Maintainer: Ginsu
 Author: Ginsu
 Section: Tweaks
-Depends: dev.theos.orion14, firmware (>= 14.0), com.ginsu.libgscommon, com.opa334.altlist, preferenceloader
+Depends: firmware (>= 15.0), preferenceloader, com.ginsu.comet (>= 2.0.1), com.ginsu.gscore (>= 2.0.4)
