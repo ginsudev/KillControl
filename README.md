@@ -2,6 +2,12 @@
 
 Kill every app with one swipe, for iOS 15 and later.
 
+<p>
+  <img src="Screenshots/switcher.png" width="240" alt="A lock badge on a protected app in the app switcher">
+  <img src="Screenshots/alert.png" width="240" alt="KillControl asking before it kills all apps">
+  <img src="Screenshots/settings.png" width="240" alt="KillControl's Behaviour settings">
+</p>
+
 ## Features
 
 - **Swipe down to kill all.** Swipe down on any card in the app switcher. KillControl can ask first.
@@ -27,3 +33,7 @@ make package ROOTLESS=1   # Rootless
 ```
 
 `./release.sh` builds both for release.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
