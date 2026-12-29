@@ -1,0 +1,4 @@
+module KillControlPrefsC {
+    umbrella "."
+    export *
+}

@@ -1,18 +1,16 @@
-ARCHS = arm64 arm64e
-THEOS_DEVICE_IP = root@localhost -p 2222
+export ARCHS = arm64 arm64e
+export TARGET = iphone:clang:26.5:15.0
+
+ROOTLESS ?= 0
 INSTALL_TARGET_PROCESSES = SpringBoard
-TARGET = iphone:clang:14.4:14
-PACKAGE_VERSION = 1.2.2
+export PACKAGE_VERSION = 2.0.0
+
+ifeq ($(ROOTLESS),1)
+	export THEOS_PACKAGE_SCHEME = rootless
+endif
 
 include $(THEOS)/makefiles/common.mk
 
-TWEAK_NAME = KillControl
-
-KillControl_PRIVATE_FRAMEWORKS = SpringBoard SpringBoardServices
-KillControl_FILES = $(shell find Sources/KillControl -name '*.swift') $(shell find Sources/KillControlC -name '*.m' -o -name '*.c' -o -name '*.mm' -o -name '*.cpp')
-KillControl_SWIFTFLAGS = -ISources/KillControlC/include
-KillControl_CFLAGS = -fobjc-arc -ISources/KillControlC/include
-
-include $(THEOS_MAKE_PATH)/tweak.mk
-SUBPROJECTS += killcontrol
+SUBPROJECTS += KillControl
+SUBPROJECTS += KillControlPrefs
 include $(THEOS_MAKE_PATH)/aggregate.mk
